@@ -8,4 +8,4 @@ Adding in more ground truth data will also multiple the line with respect to the
 
 ![image](https://user-images.githubusercontent.com/15839076/196750042-58f20803-c5c7-426a-9adf-fd89085e531c.png)
 
-My expectation the price of adding substantial ground truth will be improved model quality retention.
+My expectation the price of adding substantial ground truth data will be improved model quality retention.
